@@ -1,0 +1,16 @@
+# InsightFace人脸检测服务依赖
+
+# Web框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# 图像处理
+Pillow==10.2.0
+numpy==1.26.3
+
+# InsightFace核心
+insightface==0.7.3
+onnxruntime==1.16.3
+
+# HTTP客户端 (可选)
+httpx==0.26.0
